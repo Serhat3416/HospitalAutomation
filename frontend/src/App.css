@@ -1,0 +1,68 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f6fc;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #040404;
+}
+
+.entity-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.entity-form input,
+.entity-form select {
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.entity-form button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #4a90e2;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.entity-form button:hover {
+  background: #357ab7;
+}
+
+.entity-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+.entity-table th, .entity-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.entity-table th {
+  background: #4a90e2;
+  color: #fff;
+}
+
+.entity-table tr:hover {
+  background: #f1f7ff;
+}
